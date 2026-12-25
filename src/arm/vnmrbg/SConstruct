@@ -10,10 +10,8 @@ import buildMethods
 
 # MAC -> darwin, Linux -> linux2
 platform = sys.platform
-opensource = "false"
-gplsource  = "false"
 opensource = "true"
-# gplsource  = "true"
+gplsource  = "true"
 
 # target to build
 vnmrbgTarget = 'Vnmrbg'
